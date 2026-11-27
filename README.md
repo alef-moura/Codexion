@@ -237,10 +237,3 @@ They supported:
 
 All AI-assisted explanations and suggestions were reviewed critically. The implementation and technical decisions must be understood and validated by the author.
 
-## Author
-
-**alesferr**
-
-42 São Paulo — Software Engineering Student
-
-[GitHub Profile](https://github.com/alesferr)
